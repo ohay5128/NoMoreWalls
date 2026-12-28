@@ -9,9 +9,6 @@ proxies:
     short-id: '!!str 88112784'
   server: hk-2.fzvip1.com
   servername: www.lamer.com.hk
-  skip-cert-verify: true
-  tfo: false
   tls: false
   type: vless
-  udp: true
   uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d

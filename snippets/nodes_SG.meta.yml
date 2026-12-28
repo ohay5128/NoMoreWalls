@@ -9,21 +9,9 @@ proxies:
     short-id: '!!str d775f62d2182fd20'
   server: 107.149.188.183
   servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
   tls: false
   type: vless
-  udp: true
   uuid: b1524e4c-fe0a-4e76-a07a-bfd8f76b839e
-- client-fingerprint: chrome
-  name: 🇸🇬 新加坡2|@ripaojiedian
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  port: 24200
-  server: hk-1.fzvip1.com
-  skip-cert-verify: true
-  sni: www.lamer.com.sg
-  type: anytls
-  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
